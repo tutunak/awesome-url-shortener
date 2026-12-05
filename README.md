@@ -30,6 +30,7 @@ Browsable, searchable version: **[shorteners.tutunak.com](https://shorteners.tut
 * [refer.is](https://refer.is/) - Link Shortener, QR Codes, and Click Analytics.
 * [s.ee](https://s.ee) - Premium URL Shortener with analytics.
 * [san.aq](https://san.aq) - scott's url shortener (usable with `curl`).
+* [Scanstone](https://www.scanstone.ca) - scst.one short links and editable QR codes with click counts; 10 free, no ad or preview page, and redirects keep working if you cancel.
 * [short.io](https://short.io) - Branded short links on custom domains with analytics and team management.
 * [short.reus.nc](https://short.reus.nc) - Reus's URL shortener - hosted in France - API available.
 * [shorten-url.com](https://shorten-url.com) - Feature rich multi language service with affordable premium plan (lyn.bz domain).
