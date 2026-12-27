@@ -15,7 +15,7 @@ Browsable, searchable version: **[shorteners.tutunak.com](https://shorteners.tut
 * [fwd2.app](https://fwd2.app) - Forward to. A URL shortener with a one-time revocation key.
 * [Go2ULink](https://go2u.link/) - Private URL Shortener with Chrome Extension (https://www.go2u.link/Extension).
 * [han.gl](https://han.gl) - Korean URL Shortener Service.
-* [humm.to](https://humm.to) - Free link shortener with no signup and optional custom aliases, plus zero-knowledge encrypted pages and post-quantum email.
+* [humm.to](https://humm.to/links) - Free link shortener with optional custom aliases and no click tracking.
 * [is.gd](https://is.gd) - Free no-registration shortener with custom aliases, optional click stats and a simple API.
 * [kes.im](https://kes.im) - No-log URL shortener works on top of Cloudflare Workers.
 * [KurzeLinks.de](https://kurzelinks.de) - Link shortener based in Germany.
