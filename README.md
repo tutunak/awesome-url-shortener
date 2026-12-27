@@ -6,6 +6,7 @@ Browsable, searchable version: **[shorteners.tutunak.com](https://shorteners.tut
 
 ## Url Shortener Services
 
+* [bilt.ly](https://bilt.ly) - Short links with a QR code for each one, link-in-bio pages and click analytics, with a free plan and paid plans from $5.99 a month.
 * [bit.ly](https://bitly.com) - Link management platform with branded short links, QR codes and click analytics.
 * [bl.ink](https://www.bl.ink) - Branded short links and QR codes aimed at business and enterprise marketing teams.
 * [clicky.me](https://clicky.me) - Shortener from Clicky Web Analytics that reports aggregate and per-visitor stats for each link.
